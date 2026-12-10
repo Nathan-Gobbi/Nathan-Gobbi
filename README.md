@@ -25,6 +25,9 @@ negócio com código simples e bem organizado.
 | --- | --- | --- |
 | [**bike-erp**](https://github.com/Nathan-Gobbi/bike-erp) | ERP para bicicletaria: Ordem de Serviço, leitura de código de barras, relatórios PDF e perfis de acesso, com decisões de arquitetura documentadas em ADRs | Python, Odoo 18, PostgreSQL, Docker (Doodba) |
 | [**dev-task-agent**](https://github.com/Nathan-Gobbi/dev-task-agent) | Agente de terminal que analisa uma tarefa de desenvolvimento, gera um plano técnico e o revisa em ciclo, usando uma LLM local | Python, LangGraph, Ollama, pytest |
+| [**app-canais-de-venda**](https://github.com/Nathan-Gobbi/app-canais-de-venda) | Importação de vendas e extratos, controle de estoque e análise de margem por canal | Odoo 18, Python, openpyxl |
+| [**app-agente-ia**](https://github.com/Nathan-Gobbi/app-agente-ia) | Assistente de consulta a produtos, estoque e vendas com as permissões do usuário no ERP | Odoo 18, Pydantic AI, OpenAI |
+| [**market-seller-insights**](https://github.com/Nathan-Gobbi/market-seller-insights) | Análise de concorrência no catálogo do Mercado Livre e margem por anúncio | Odoo 18, Python, API do Mercado Livre |
 
 ## Contato
 
